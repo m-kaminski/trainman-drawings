@@ -440,12 +440,30 @@
         "filename": "trainman_base.kicad_sch",
         "name": "trainman_base",
         "uuid": "7285e7ed-4245-4f20-9efe-b4f7c11f610e"
+      },
+      {
+        "filename": "rewure_jtd1503gyr.kicad_sch",
+        "name": "rewire JTD1503GYR",
+        "uuid": "57c6619c-6c42-431f-b25e-3a1904ccf39a"
+      },
+      {
+        "filename": "trainman_motherboard.kicad_sch",
+        "name": "Trainman_motherboard",
+        "uuid": "dcb586c2-564b-4e54-bd2d-97c4329f920c"
       }
     ],
-    "used_designators": "#PWR1-4,Brd1,D1-3,J1,Q1-3,R1-7,Sem2-4,U1-6",
+    "used_designators": "#PWR1-8,A1,Brd1,D1-8,Disp2,J1-9,L2-3,Q1-3,R1-54,Sem2-4,U1-18",
     "variants": []
   },
   "sheets": [
+    [
+      "dcb586c2-564b-4e54-bd2d-97c4329f920c",
+      "Trainman_motherboard"
+    ],
+    [
+      "57c6619c-6c42-431f-b25e-3a1904ccf39a",
+      "rewire JTD1503GYR"
+    ],
     [
       "7285e7ed-4245-4f20-9efe-b4f7c11f610e",
       "trainman_base"

@@ -1,0 +1,3 @@
+[submodule "eda/ki-lime-pi-to-go"]
+	path = eda/ki-lime-pi-to-go
+	url = git@github.com:recursivenomad/ki-lime-pi-to-go.git
